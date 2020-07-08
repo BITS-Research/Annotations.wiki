@@ -1,0 +1,1 @@
+A first pass is here: https://docs.google.com/document/d/1M1DY3NV7NBq5XOpWxqrJ2zBPB48BNi722pdVg9g9YHg/edit?usp=sharing 
