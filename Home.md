@@ -1,3 +1,3 @@
-Weekly Agenda: [08/26/2020](https://docs.google.com/document/d/1duiMg0adNajcqG_kJfz_P5Widt6AaJfclCXkd8JHs7M/edit)
+Weekly Agenda: [09/31/2020](https://docs.google.com/document/d/1leH3_LGklB484ALjsg8inl3SQMAl5rfRJoCDgxK9MVk/edit)
 
 Documentation of resources coming soon!
