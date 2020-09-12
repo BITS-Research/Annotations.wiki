@@ -1,4 +1,4 @@
-In Progress:
+**In Progress:**
 
 Edge articles to be evaluated in [Paperpile](https://paperpile.com/shared/GqTwF6) or [Zotero](https://www.zotero.org/groups/2560481/web_annotations_slr/collections/MCN3NFUL).
 
