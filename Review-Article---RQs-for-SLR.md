@@ -1,3 +1,5 @@
+**Initial Research Questions**
+
 By implementing a SLR protocol we have produced findings that are replicable and transparent. We are seeking to answer the following research questions
 
 1. Since 2008 - how have annotations been implemented and used across the web? What topics have emerged or evolved since Hunter's writing? 
@@ -5,7 +7,7 @@ By implementing a SLR protocol we have produced findings that are replicable and
 
 (These are far far from final)
 
-Research Questions from Roadmap:
+**Research Questions from Roadmap**
 
 RQ 1: What is the frequency of research into social annotations, and how has that frequency changed over time 
 This answered by inclusion criteria applied to full corpus 
