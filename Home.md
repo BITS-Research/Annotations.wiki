@@ -1,4 +1,4 @@
-[Project Status](https://docs.google.com/document/d/1B2tctNUywgTDbwcneMJzFq3MjbTvL_407yIMH9kGFGY/edit)
+[Project Status](https://docs.google.com/document/d/1B2tctNUywgTDbwcneMJzFq3MjbTvL_407yIMH9kGFGY/edit) (09/18/2020)
 
 [Project Roadmap](https://docs.google.com/document/d/1jwiBadVfECPmZNkuvrlrwOeE7a54Pfx_Fr2DUdwaDiI/edit)
 
