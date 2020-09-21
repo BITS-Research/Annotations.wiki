@@ -8,8 +8,8 @@
 
 [Current WA SLR Corpus](https://docs.google.com/spreadsheets/d/1BadNbfVE_tVsYR6fP9dvHC4bxLuc2C_RtFIkZZfpeSw/edit#gid=0) (9/02/2020)
 
-[Project Documentation](https://github.com/BITS-Research/Annotations/wiki/Project-Documentation) 
+[Project Documentation](https://github.com/BITS-Research/Annotations/wiki/Project-Documentation). 
 External links to all of the project's documents and resources.
 
-[Agendas](https://github.com/BITS-Research/Annotations/wiki/Agendas) 
+[Agendas](https://github.com/BITS-Research/Annotations/wiki/Agendas). 
 Collection of all meeting agendas.
