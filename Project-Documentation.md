@@ -1,4 +1,10 @@
 **Annotations SLR Documents**
+* [Project Status](https://docs.google.com/document/d/1B2tctNUywgTDbwcneMJzFq3MjbTvL_407yIMH9kGFGY/edit)
+* [Project Roadmap](https://docs.google.com/document/d/1jwiBadVfECPmZNkuvrlrwOeE7a54Pfx_Fr2DUdwaDiI/edit)
+* [Annotations Review Outline](https://docs.google.com/document/d/1M1DY3NV7NBq5XOpWxqrJ2zBPB48BNi722pdVg9g9YHg/edit)
+* [Annotations SLR Protocol](https://docs.google.com/document/d/1e51ryg2KT9wzx6ZY04Dtjcw6zsiLnZ2wjORWeckaO6E/edit)
+* [Ana's Notes on Hunter Article](https://docs.google.com/document/d/1d8INF7Y-8CLm2Saju0OC-wqr_eErNz2JOQnKIgoyFhc/edit)
+* [Ana's SLR Reflections](https://docs.google.com/document/d/1Te0iG4hxEZT5aPztarntQDjZemb7j84zaga2l3TbmcA/edit)
 * [Agendas](https://github.com/BITS-Research/Annotations/wiki/Agendas)
 
 **Annotations SLR Spreadsheets**
